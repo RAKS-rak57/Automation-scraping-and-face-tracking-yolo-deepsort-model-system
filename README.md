@@ -106,7 +106,8 @@ https://github.com/Manpreet-kour/Face_recognition/blob/main/yolov8n-face.pt
 2. Metadata verification for valid MP4 files  
 3. Safe stream-based download  
 4. Automatic fallback if scraping fails  
-
+5. you can download videos from this platform and can try it out
+   https://free-stock.video/human-face
 ---
 
 ## 🎛️ Runtime Modes
