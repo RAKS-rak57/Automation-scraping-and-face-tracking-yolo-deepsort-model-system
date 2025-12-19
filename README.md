@@ -95,6 +95,9 @@ Create a models folder and place:
 
 models/yolov8n-face.pt
 
+you can download the yollov8n-face.pt file from this site 
+
+https://github.com/Manpreet-kour/Face_recognition/blob/main/yolov8n-face.pt
 ---
 
 ## 🔍 How Scraping Works
